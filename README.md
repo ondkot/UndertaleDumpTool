@@ -1,3 +1,6 @@
+# Quick disclaimer
+This project is not mine, it was made by femloy, but it got deleted or something, so i am just keeping it online. I might do some changes to the code in the future.
+
 # UndertaleDumpTool
 ![Static Badge](https://img.shields.io/badge/I%20love%20Undertale!-I%20love%20the%20game%20Undertale%20released%20by%20Toby%20Fox%20in%202015-red?logo=undertale&logoColor=red)
 
